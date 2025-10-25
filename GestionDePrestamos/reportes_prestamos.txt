@@ -1,0 +1,20 @@
+=== REPORTES DE PRESTAMOS ITCA ===
+
+Top 3 equipos más solicitados:
+1) NOTEBOOK (id=1) - 2 prestamos
+2) EPSON (id=2) - 1 prestamos
+3) TEREABYTE (id=3) - 1 prestamos
+
+Prestamos activos por tipo de equipo:
+- LAPTOP: 1
+- PROYECTOR: 0
+- KIT_ELECTRONICA: 0
+- IMPRESORA: 0
+- OTRO: 0
+
+Porcentaje de uso (relativo al total de minutos registrados):
+- NOTEBOOK (id=1): 15.54%
+- EPSON (id=2): 37.58%
+- TEREABYTE (id=3): 20.27%
+- NOTEBOOK (id=4): 26.60%
+- INTEL2 (id=5): 0.00%
